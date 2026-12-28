@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "synthetic_records": 12000,
+  "monthly_records": 600,
+  "monitoring_cycles": 12,
+  "stable_cycles": 6,
+  "labels_delayed_from": 10,
+  "drift_step": 0.20,
+  "psi_bins": 10,
+  "psi_amber": 0.10,
+  "psi_red": 0.25,
+  "classification_threshold": 0.50,
+  "auc_drop_amber": 0.03,
+  "auc_drop_red": 0.07,
+  "minimum_labels": 50,
+  "bootstrap_reps": 100
+}
